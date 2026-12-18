@@ -1,16 +1,24 @@
 Hello, my name is Edu Machuca ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 
-###### <span style="color: #f2cf4a; font-family: Babas; font-size: 2em;">Data Analyst | Automation processes | Economics.</span>
+###### <span style="color: #f2cf4a; font-family: Babas; font-size: 2em;">Edu Machuca López | Data Analyst | Python Automation | Business Intelligence | Time Series.</span>
 
 ------------------------------------------------------------------------------------------------------------------
 
 
 I have a strong interest in econometrics and have engaged in several projects to deepen my understanding. 
-While I've completed various projects, I still consider myself in the learning phase, continuously seeking to expand my knowledge.
 
 * 🌍  I'm based in Gijon / Palma de Mallorca / Brussels (Traveling quite often between them)
 * 🧠  I'm learning Python, Django, R, Matlab, PowerBI
 * 🤝  I'm open to collaborate on DataViz projects, automation of routinary and recursive processes: I like thinking on the design of scripts that make our lifes easier.
+* 👩🏽‍💻  If you are a recruiter, have a look to this dashboard
+  
+### Featured Project: Email Intelligence Dashboard
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit)](https://edu-email-intelligence.streamlit.app)
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-View_Source-181717?style=for-the-badge&logo=github)](https://github.com/edum4l0/email-intelligence-dashboard)
+
+Interactive dashboard featuring email classification, dynamic KPIs, automated insights and data exploration. Built with fully synthetic data.
 
 ### Skills
 

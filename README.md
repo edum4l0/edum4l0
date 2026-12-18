@@ -5,7 +5,11 @@ Hello, my name is Edu Machuca ![](https://user-images.githubusercontent.com/1835
 ------------------------------------------------------------------------------------------------------------------
 
 
-I have a strong interest in econometrics and have engaged in several projects to deepen my understanding. 
+I'm Edu Machuca López, a Data Analyst with 5+ years of experience in business reporting, process automation and data analysis.
+I can transform operational data into actionable reports using Python, SQL, Pandas, Excel and Power BI.
+My projects focus on building practical solutions that automate repetitive workflows, improve data quality and support business decisions.
+
+**Currently exploring new opportunities in Data Analytics, Business Intelligence and Python Automation.** 
 
 * 🌍  I'm based in Gijon / Palma de Mallorca / Brussels (Traveling quite often between them)
 * 🧠  I'm learning Python, Django, R, Matlab, PowerBI
